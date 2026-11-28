@@ -8,14 +8,11 @@
 ![LangGraph](https://img.shields.io/badge/LangGraph-Workflow-1C3C3C?style=for-the-badge)
 ![Redis](https://img.shields.io/badge/Redis-Rate%20Limits-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-Ready-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Security Evals](https://img.shields.io/badge/Security%20Evals-Passing-2E7D32?style=for-the-badge)
-![Audit Ready](https://img.shields.io/badge/Audit-Ready-0F766E?style=for-the-badge)
 ![License MIT](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)
 
 [Overview](#what-it-demonstrates) · [Demo](#demo) · [Screenshots](#screenshots) · [Architecture](#architecture) · [API](docs/api-examples.md) · [Release Notes](CHANGELOG.md) · [Security](docs/threat-model.md) · [Roadmap](docs/enterprise-deployment-roadmap.md)
 
-Backend platform for safe AI assistants in banking, medical, legal, and enterprise environments.
+Backend platform for AI assistants, designed around the constraints of regulated environments such as finance, healthcare, and legal work. It is an independent R&D project.
 
 This is not a chatbot with PDF.
 
@@ -27,7 +24,7 @@ The goal is to demonstrate the engineering layer around AI agents: RAG, governan
 
 - Secure RAG assistant with source-bound answers and citations.
 - Governed LLM Wiki with immutable sources, compiled claims, contradiction detection, knowledge diffs, historical impact replay, approval-gated publication, and versioned releases.
-- Knowledge Control Center with explainable health controls, operator review queue, claim provenance, source freshness, release lineage, and premium responsive UX.
+- Knowledge Control Center with explainable health controls, operator review queue, claim provenance, source freshness, and release lineage.
 - Interactive Governance Atlas with a rotatable 2.5D system map, governed flow animation, modeled change-impact blast radius, deep links into real platform controls, and searchable code-symbol drill-down generated from deterministic AST evidence.
 - Controlled Obsidian Vault Connector with allowlisted Markdown scanning, persisted Preview Diff, drift-safe apply, `Open in Obsidian` deep links, and a knowledge governance graph.
 - Secure Context Vault with encrypted supplemental context, short-lived step-up access, scope and TTL controls, single-run consumption, secret/injection scans, and metadata-only audit evidence.
